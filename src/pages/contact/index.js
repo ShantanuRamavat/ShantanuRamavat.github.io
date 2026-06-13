@@ -19,14 +19,14 @@ export const ContactUs = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setFormdata({ loading: true });
-
     const templateParams = {
-      from_name: formData.email,
-      user_name: formData.name,
+      from_name: formData.name,
+      reply_to: formData.email,
       to_name: contactConfig.YOUR_EMAIL,
       message: formData.message,
     };
+
+    setFormdata({ ...formData, loading: true });
 
     emailjs
       .send(

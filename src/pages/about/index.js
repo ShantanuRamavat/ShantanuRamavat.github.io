@@ -31,7 +31,9 @@ export const About = () => {
           </Col>
           <Col lg="7" className="d-flex align-items-center">
             <div>
-              <p>{dataabout.aboutme}</p>
+              {dataabout.aboutme.split("\n\n").map((para, i) => (
+                <p key={i}>{para}</p>
+              ))}
             </div>
           </Col>
         </Row>
@@ -60,19 +62,16 @@ export const About = () => {
             <h3 className="color_sec py-4">Skills</h3>
           </Col>
           <Col lg="7">
-            {skills.map((data, i) => {
+            {["Advanced", "Intermediate", "Beginner"].map((level) => {
+              const levelSkills = skills.filter((s) => s.level === level);
+              if (!levelSkills.length) return null;
               return (
-                <div key={i}>
-                  <h3 className="progress-title">{data.name}</h3>
-                  <div className="progress">
-                    <div
-                      className="progress-bar"
-                      style={{
-                        width: `${data.value}%`,
-                      }}
-                    >
-                      <div className="progress-value">{data.value}%</div>
-                    </div>
+                <div key={level} className="skill_level_group">
+                  <h6 className={`skill_level_label skill_level_label--${level.toLowerCase()}`}>{level}</h6>
+                  <div className="skill_tags">
+                    {levelSkills.map((s, i) => (
+                      <span key={i} className={`skill_tag skill_tag--${level.toLowerCase()}`}>{s.name}</span>
+                    ))}
                   </div>
                 </div>
               );

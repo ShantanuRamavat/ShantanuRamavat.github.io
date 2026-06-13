@@ -1,3 +1,16 @@
+.statement-fade {
+  display: inline-block;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.statement-visible {
+  opacity: 1;
+}
+
+.statement-hidden {
+  opacity: 0;
+}
+
 section {
     flex: 1 0 auto;
     position: relative;
@@ -93,7 +106,7 @@ section {
 
 .intro_sec .h_bg-image {
     background-size: cover;
-    background-position: center;
+    background-position: center 15%;
     min-height: 700px;
     position: relative;
 }
