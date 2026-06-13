@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.396545b5.css",
+    "main.js": "/static/js/main.389c6dd0.js",
+    "static/media/nexus-logo.png": "/static/media/nexus-logo.debfde6a11967586c793.png",
+    "static/media/profile.jpg": "/static/media/profile.928ab4b8c7230b73ae9c.jpg",
+    "static/media/ai-therapist-logo.jfif": "/static/media/ai-therapist-logo.2577031bf265be259847.jfif",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.396545b5.css",
+    "static/js/main.389c6dd0.js"
+  ]
+}
