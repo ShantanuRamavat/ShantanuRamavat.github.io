@@ -21,14 +21,19 @@ const introdata = {
 
 const dataabout = {
     title: "A bit about myself",
-    aboutme: "I build and ship AI systems end-to-end — from model design to deployable infrastructure. M.S. in Applied Machine Learning at the University of Maryland (May 2027), B.S. Computer Science from VIT Vellore.\n\nRecent work: built Nexus Research, a production multi-agent research pipeline (FastAPI, LangGraph, Llama 3.3 70B via Groq) that orchestrates Researcher → Fact-Checker → Critic → Writer agents with a quality-gate feedback loop, RAG retrieval via Qdrant, and an independent LLM-as-judge evaluation harness — backed by PostgreSQL, Redis, and Docker Compose. Earlier, developed AI Therapist, a voice-enabled RAG mental health assistant using LangChain, Groq LLaMA-3.3, and ChromaDB, and AutoInsight AI, an LLM-powered analytics platform for SMEs on AWS.\n\nStack: Python, PyTorch, FastAPI, LangChain/LangGraph, Qdrant, Docker, AWS (Cloud Practitioner & Solutions Architect Associate certified).\n\nOpen to AI/ML Engineering, Data Engineering, and forward-deployed/applied roles for Summer 2026/2027.",
+    aboutme: "I architect and ship end-to-end AI systems — from data pipelines and model training to multi-agent orchestration and production deployment. M.S. Applied Machine Learning, University of Maryland (May 2027). AWS Certified Solutions Architect & Cloud Practitioner.\n\nRecent work: Built Nexus Research, a production multi-agent pipeline (FastAPI, LangGraph, Llama 3.3 70B) orchestrating Researcher → Fact-Checker → Critic → Writer agents with a quality-gate feedback loop, RAG retrieval via Qdrant, and an independent LLM-as-judge evaluation harness. Previously shipped AI Therapist (voice-enabled RAG mental health assistant) and AutoInsight AI (LLM-powered analytics for SMEs on AWS).\n\nI work across the full stack — scalable data pipelines, ML model deployment, LLM integration, and cloud infrastructure — and am actively targeting roles where engineering depth meets customer impact.\n\nOpen to AI/ML Engineering, Data Engineering, and forward-deployed roles — Full-time 2027.",
 };
 
 const worktimeline = [
     {
-        jobtitle: "AI/ML Engineer Intern",
-        where: "AutoInsight AI",
-        date: "2024",
+        jobtitle: "M.S. Applied Machine Learning",
+        where: "University of Maryland, College Park",
+        date: "2025 - 2027",
+    },
+    {
+        jobtitle: "B.S. Computer Science",
+        where: "Vellore Institute of Technology",
+        date: "2021 - 2025",
     },
     {
         jobtitle: "Machine Learning Intern",
@@ -38,34 +43,63 @@ const worktimeline = [
 ];
 
 const skills = [
-    { name: "Python", level: "Advanced" },
-    { name: "Machine Learning", level: "Advanced" },
-    { name: "LLMs & Generative AI", level: "Advanced" },
-    { name: "LangChain / LangGraph", level: "Advanced" },
-    { name: "Deep Learning", level: "Advanced" },
-    { name: "FastAPI", level: "Intermediate" },
-    { name: "PyTorch / TensorFlow", level: "Intermediate" },
-    { name: "NLP", level: "Intermediate" },
-    { name: "Computer Vision (OpenCV)", level: "Intermediate" },
-    { name: "AWS", level: "Intermediate" },
-    { name: "Docker", level: "Intermediate" },
-    { name: "SQL / PostgreSQL", level: "Intermediate" },
-    { name: "Java", level: "Beginner" },
-    { name: "C / C++", level: "Beginner" },
+  // AI & LLM Engineering
+  { name: "LLMs & Generative AI", level: "Advanced", category: "AI Engineering" },
+  { name: "LangChain / LangGraph", level: "Advanced", category: "AI Engineering" },
+  { name: "RAG Architectures", level: "Advanced", category: "AI Engineering" },
+  { name: "Multi-Agent Systems", level: "Advanced", category: "AI Engineering" },
+  { name: "Prompt Engineering", level: "Advanced", category: "AI Engineering" },
+  { name: "Vector Databases (Qdrant / ChromaDB / Pinecone)", level: "Advanced", category: "AI Engineering" },
+  { name: "Embeddings & Semantic Search", level: "Advanced", category: "AI Engineering" },
+  { name: "OpenAI / Anthropic / Groq APIs", level: "Advanced", category: "AI Engineering" },
+  { name: "Multimodal AI (Vision, Audio, Speech)", level: "Intermediate", category: "AI Engineering" },
+  { name: "AI Evaluation & LLM-as-Judge", level: "Intermediate", category: "AI Engineering" },
+
+  // ML Engineering
+  { name: "Python", level: "Advanced", category: "ML Engineering" },
+  { name: "Machine Learning", level: "Advanced", category: "ML Engineering" },
+  { name: "Deep Learning", level: "Advanced", category: "ML Engineering" },
+  { name: "PyTorch / TensorFlow", level: "Advanced", category: "ML Engineering" },
+  { name: "NLP", level: "Advanced", category: "ML Engineering" },
+  { name: "Feature Engineering", level: "Advanced", category: "ML Engineering" },
+  { name: "Model Evaluation & Optimization", level: "Advanced", category: "ML Engineering" },
+  { name: "Computer Vision (OpenCV)", level: "Intermediate", category: "ML Engineering" },
+  { name: "Scikit-Learn", level: "Intermediate", category: "ML Engineering" },
+  { name: "Reinforcement Learning", level: "Intermediate", category: "ML Engineering" },
+
+  // Data Engineering
+  { name: "SQL / PostgreSQL", level: "Advanced", category: "Data Engineering" },
+  { name: "ETL Pipeline Design", level: "Advanced", category: "Data Engineering" },
+  { name: "Apache Kafka", level: "Intermediate", category: "Data Engineering" },
+  { name: "Apache Spark", level: "Intermediate", category: "Data Engineering" },
+  { name: "Apache Airflow", level: "Intermediate", category: "Data Engineering" },
+  { name: "dbt", level: "Intermediate", category: "Data Engineering" },
+  { name: "Data Warehousing (Snowflake / Redshift / BigQuery)", level: "Intermediate", category: "Data Engineering" },
+  { name: "Streaming vs Batch Pipelines", level: "Intermediate", category: "Data Engineering" },
+  { name: "Redis", level: "Intermediate", category: "Data Engineering" },
+
+  // Infrastructure & DevOps
+  { name: "FastAPI", level: "Advanced", category: "Infrastructure" },
+  { name: "Docker", level: "Advanced", category: "Infrastructure" },
+  { name: "AWS", level: "Advanced", category: "Infrastructure" },
+  { name: "Kubernetes", level: "Intermediate", category: "Infrastructure" },
+  { name: "CI/CD (GitHub Actions)", level: "Intermediate", category: "Infrastructure" },
+  { name: "Terraform / IaC", level: "Intermediate", category: "Infrastructure" },
+  { name: "Prometheus / Datadog (Monitoring)", level: "Intermediate", category: "Infrastructure" },
 ];
 
 const services = [
     {
         title: "AI & LLM Engineering",
-        description: "Building production-grade multi-agent systems, RAG pipelines, and LLM-powered applications using LangGraph, FastAPI, Groq, and leading open-source models.",
+        description: "Designing and deploying end-to-end AI systems — from fine-tuned open-source models and multimodal pipelines to production RAG architectures, multi-agent orchestration, and vector search  — built to run in production, not just demos.",
     },
     {
-        title: "Machine Learning & Data Science",
-        description: "Designing and deploying ML pipelines for classification, time-series forecasting, anomaly detection, and predictive analytics using Scikit-Learn, Keras, and PyTorch.",
+        title: "ML Engineering", 
+        description: "Taking models from experiment to production — training, evaluation, optimization, and scalable deployment of machine learning systems.",
     },
     {
-        title: "Computer Vision",
-        description: "Developing real-time vision systems for facial expression recognition, gesture detection, and landmark tracking using OpenCV, MediaPipe, and deep learning.",
+        title: "Data Engineering",
+        description: "Designing scalable data infrastructure — building batch and streaming pipelines, cloud data warehouses, and orchestration systems that turn raw data into reliable, queryable assets.",
     },
 ];
 
@@ -78,7 +112,7 @@ const dataportfolio = [
     {
         img: aiTherapistLogo,
         description: "AI Therapist — RAG-based mental health assistant with real-time voice interaction using LangChain, Groq LLaMA-3.3-70B, ChromaDB, and a Flask backend.",
-        link: "#",
+        link: "https://github.com/ShantanuRamavat/Mental-Health-Chatbot-with-Speech-Synthesis---RAG-Based",
     },
 ];
 
